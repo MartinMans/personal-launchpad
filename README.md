@@ -37,6 +37,16 @@ Bundle colors stay independent from child item colors. If a colored item is ungr
 
 Organize your activities into contexts such as Work, Study, Gaming, or Daily. Use the bottom Spaces strip to switch contexts, and right-click a Space label to create, rename, or delete Spaces. Activities scroll within their own area, showing up to two complete rows above the Spaces strip.
 
+### New in v1.1.0
+
+The screenshots below show the previous release.
+
+- **Reorder** — Press Shift or click Reorder. Click tiles to select them, then drag the group to a Space. Delete or Backspace asks for confirmation. Ctrl+A selects all and Esc clears selection. Hold Ctrl while dragging a single tile to merge.
+- **Shortcuts** — Use Left/Right, A/D or the mouse back/forward buttons to switch Spaces. Change keyboard bindings in Settings → Shortcuts.
+- **Import & Export** — Expand a Space to choose individual tiles or whole bundles. Review paths, URLs and arguments before sharing an unencrypted .plconfig file. The file does not carry the apps or documents themselves. Imports go to one new numbered Space such as Imported#1, or to the current Space. At six Spaces, use the current one. Including preferences on import replaces existing preferences.
+- **Health** — Choose Check now to review targets in every Space. Reconnect offline drives before retrying. Locate a replacement for a missing target and review the change before saving.
+- **Updates** — Click the underlined notice in the Spaces bar to open Settings → Updates.
+
 ### Reorder Mode
 
 Reorder Mode is for shaping the launchpad: move tiles, merge tiles into bundles, delete targeted tiles or bundle items, move tiles across Spaces, and move bundle child items out as standalone activities.
@@ -67,7 +77,7 @@ Launchpad checks quietly after startup and daily while running. Settings shows w
 
 Download the current Windows installer from the [GitHub Releases](https://github.com/MartinMans/personal-launchpad/releases) page.
 
-The current release is `v1.0.5`, distributed as a single Windows x64 NSIS EXE. Install v1.0.3 manually when upgrading from v1.0.2; later releases are offered in Settings. When a newer version is available, choose View update to read its release notes and download it. You can keep using Launchpad during the download, then return to install and restart. See the [release notes](CHANGELOG.md#103) for backup-first MSI transition instructions. Installer files are attached to GitHub Releases and are not committed to this repository.
+The current release is `v1.1.0`, distributed as a single Windows x64 NSIS EXE. Install v1.0.3 manually when upgrading from v1.0.2; later releases are offered in Settings. In v1.1.0, open Settings → Updates to read release notes and download a newer version. You can keep using Launchpad during the download, then return to install and restart. See the [release notes](CHANGELOG.md#103) for backup-first MSI transition instructions. Installer files are attached to GitHub Releases and are not committed to this repository.
 
 ## Release Notes
 

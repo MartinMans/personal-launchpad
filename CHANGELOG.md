@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0
+
+- Select several tiles in Reorder Mode and drag them together, including across Spaces. Use Delete or Backspace to review a group deletion, then Undo if needed.
+- Share whole Spaces, bundles or individual tiles with Import & Export. Bring them into a new numbered Space or the current one. Preferences are optional.
+- Run Activity Health to find missing targets across Spaces and repair them one at a time.
+- Customize keyboard shortcuts. Switch Spaces with A/D, the arrow keys or your mouse's back and forward buttons.
+- Open Updates directly from the Spaces bar. Settings now groups controls into tabs.
+- Reorder Mode keeps tile sizes stable and avoids clipped edges and extra scrolling. One wheel tick advances one row.
+
 ## 1.0.5
 
 - Fixed activity tiles scrolling behind the Spaces bar. The activity area now shows up to two complete rows with a separate scrollbar and smooth row snapping.
